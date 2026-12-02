@@ -4,7 +4,8 @@
 
 #### Registrasi Pengguna (`POST /api/register`)
 Mendaftarkan akun pengguna baru ke dalam sistem (`201 Created`).
-![Registrasi Pengguna](screenshots/Screenshot%202026-12-02%20100722.png)
+<img width="960" height="540" alt="Screenshot 2026-12-02 100722" src="https://github.com/user-attachments/assets/4585e95c-9f22-4b1e-aac3-21112395ba6b" />
+
 
 #### Login Pengguna (`POST /api/login`)
 Melakukan autentikasi pengguna menggunakan email dan password untuk mendapatkan JWT Token (`200 OK`).
